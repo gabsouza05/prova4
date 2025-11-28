@@ -1,0 +1,42 @@
+DROP DATABASE IF EXISTS escola;
+
+CREATE DATABASE escola;
+
+USE escola;
+
+CREATE TABLE alunos (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    turma VARCHAR(20) NOT NULL
+);
+
+INSERT INTO alunos (nome, turma) VALUES 
+('Gabrielly Souza', '2B'), 
+('Isabelle Borges', '2B'), 
+('Mirella Brolezi', '2B'), 
+('Maria Eduarda Urbano', '2B');
+
+CREATE TABLE oficinas (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    categoria VARCHAR(50) NOT NULL,
+    vagas INT NOT NULL CHECK (vagas >= 1)
+);
+
+INSERT INTO oficinas (nome, categoria, vagas) VALUES 
+('Teatro', 'Artes', 12), 
+('Robótica', 'Tecnologia', 28);
+
+
+CREATE TABLE inscricoes (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    data_inscricao DATE NOT NULL,
+    id_aluno INT NOT NULL,
+    id_oficina INT NOT NULL,
+    FOREIGN KEY (id_aluno) REFERENCES alunos(id),
+    FOREIGN KEY (id_oficina) REFERENCES oficinas(id)
+);
+
+INSERT INTO inscricoes (data_inscricao, id_aluno, id_oficina) VALUES
+(CURDATE(), 1, 1), 
+(CURDATE(), 2, 2);

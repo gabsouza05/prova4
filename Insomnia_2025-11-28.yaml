@@ -1,0 +1,670 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756466003799
+  modified: 1756466003799
+  description: ""
+collection:
+  - name: "Biblioteca "
+    meta:
+      id: fld_227de1ede83d4703a4663c41ae8c3b01
+      created: 1756466427061
+      modified: 1756466427061
+      sortKey: -1756466427061
+      description: ""
+    children:
+      - name: Usuários
+        meta:
+          id: fld_1afd4b3c3ee64c9c8e785f72cd4c16e5
+          created: 1756466481513
+          modified: 1756466481513
+          sortKey: -1756466481513
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_edfbc60571884fd393ff28a538878467
+          created: 1756476809751
+          modified: 1756476809751
+          sortKey: -1756476809751
+          description: ""
+  - name: Aplicativo de Músicas
+    meta:
+      id: fld_75143cdbf91243e2b42eac1c7051efad
+      created: 1757073988115
+      modified: 1757074123159
+      sortKey: -1757073988115
+      description: ""
+    children:
+      - name: Usuários
+        meta:
+          id: fld_42c2148924454bf8bd1e0b7967bfe9d5
+          created: 1757074039583
+          modified: 1757074039583
+          sortKey: -1757074039583
+          description: ""
+      - name: Músicas
+        meta:
+          id: fld_66bd264b406a465baada3b86d75729d3
+          created: 1757074067962
+          modified: 1757074067962
+          sortKey: -1757074067962
+          description: ""
+      - name: Playlists
+        meta:
+          id: fld_2a3253cce9fe4eedbd96794d23035040
+          created: 1757074080484
+          modified: 1757074233126
+          sortKey: -1757074080484
+          description: ""
+      - name: Playlists Músicas
+        meta:
+          id: fld_fb81a9c2561f4456aad8b95af955f0dd
+          created: 1757074115873
+          modified: 1757074115873
+          sortKey: -1757074115873
+          description: ""
+  - name: Loja da Isa
+    meta:
+      id: fld_70007b4bb3b64de19d17b63e95a5d5df
+      created: 1758282891796
+      modified: 1758282891796
+      sortKey: -1758282891796
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_aa69693c8d654ecea931ec985fd06120
+          created: 1758282945711
+          modified: 1758282945711
+          sortKey: -1758282945711
+          description: ""
+      - name: Produtos
+        meta:
+          id: fld_f736d53cf7054961ab936a814ccca18e
+          created: 1758282962060
+          modified: 1758282962060
+          sortKey: -1758282962060
+          description: ""
+      - name: Pedidos
+        meta:
+          id: fld_bf85bc8677c54409bf7cc331f2556b20
+          created: 1758282971450
+          modified: 1758283288746
+          sortKey: -1758282971450
+          description: ""
+  - name: Locadora
+    meta:
+      id: fld_86a8cc9013bb43a291e7a1f659be92f1
+      created: 1758893268471
+      modified: 1758893268471
+      sortKey: -1758893268471
+      description: ""
+    children:
+      - name: Filmes
+        meta:
+          id: fld_ac84913f6c1e449c852747c1d93a0f91
+          created: 1759232143943
+          modified: 1759232143943
+          sortKey: -1759232143943
+          description: ""
+      - name: Clientes
+        meta:
+          id: fld_95299dc082c242a58f42134608700d86
+          created: 1759232175704
+          modified: 1759232175704
+          sortKey: -1759232175704
+          description: ""
+      - name: Locações
+        meta:
+          id: fld_eed4953543154e7d86dab86424702cf1
+          created: 1759239805243
+          modified: 1759239805243
+          sortKey: -1759239805243
+          description: ""
+  - name: CineMigas
+    meta:
+      id: fld_32b8381a473f4914803457d665999e7f
+      created: 1759511378275
+      modified: 1759511378275
+      sortKey: -1759511378275
+      description: ""
+    children:
+      - name: Ingressos
+        meta:
+          id: fld_f257e7c302ab426cac52b8361452a394
+          created: 1759511404540
+          modified: 1759511404540
+          sortKey: -1759511404540
+          description: ""
+  - name: Teste
+    meta:
+      id: fld_e1202faedb5f400191f959b8923c84c6
+      created: 1760703076206
+      modified: 1760703076206
+      sortKey: -1760703076206
+      description: ""
+  - name: Clínica Vida
+    meta:
+      id: fld_25faa89ffb424b3caf35c52c557112b3
+      created: 1762522917538
+      modified: 1762523004284
+      sortKey: -1762522917538
+      description: ""
+    children:
+      - name: Adiministradores
+        meta:
+          id: fld_c3840843b3c847b39273b9ece8ab51bd
+          created: 1762523226831
+          modified: 1762525436861
+          sortKey: -1762523226831
+          description: ""
+  - name: Estúdio de Tatuagens
+    meta:
+      id: fld_88b9ada45d72420da0e8a9aba3fbf290
+      created: 1763129202837
+      modified: 1763129607713
+      sortKey: -1763129202837
+      description: ""
+    children:
+      - name: Agendamentos
+        meta:
+          id: fld_e1dc53290dfb46b389c5678814364694
+          created: 1763129225568
+          modified: 1763129225568
+          sortKey: -1763129225568
+          description: ""
+      - name: Clientes
+        meta:
+          id: fld_dea34e58726648e8b1e3897d10f06601
+          created: 1763129363649
+          modified: 1763129367834
+          sortKey: -1763129225668
+          description: ""
+      - name: Tatuadores
+        meta:
+          id: fld_47315e362ff84bf89dbd101e685de262
+          created: 1763129613622
+          modified: 1763129676248
+          sortKey: -1763129226268
+          description: ""
+      - name: Relatorios
+        meta:
+          id: fld_784b2782b6ad48b8931e5829d1270b63
+          created: 1764327154661
+          modified: 1764327154661
+          sortKey: -1764327154661
+          description: ""
+  - name: Reservas Biblioteca
+    meta:
+      id: fld_f7fb703177df4a49b8f49182c40bf468
+      created: 1764331702614
+      modified: 1764331702614
+      sortKey: -1764331702614
+      description: ""
+    children:
+      - name: Salas
+        meta:
+          id: fld_bd19f0469a7c4d79b3dc230a42ffd7b3
+          created: 1764331731086
+          modified: 1764331731086
+          sortKey: -1764331731086
+          description: ""
+      - name: Alunos
+        meta:
+          id: fld_b9695bc1aa6d44b080ab77a43b0d580b
+          created: 1764331844841
+          modified: 1764331844841
+          sortKey: -1764331725576.5
+          description: ""
+      - name: Reservas
+        meta:
+          id: fld_81de8861eb394415bfe9b023bac82263
+          created: 1764331872078
+          modified: 1764331872078
+          sortKey: -1764331714095.25
+          description: ""
+  - name: Controle de Oficinas
+    meta:
+      id: fld_d68eb452285c4dc9a62819bfe4e94e88
+      created: 1764354503490
+      modified: 1764354606972
+      sortKey: -1764329428637.5
+      description: ""
+    children:
+      - name: Alunos
+        meta:
+          id: fld_9fe9e0c87ee14ef08da2f89fcde3a12b
+          created: 1764354652877
+          modified: 1764354652877
+          sortKey: -1764354652877
+          description: ""
+        children:
+          - url: http://localhost:3000/cadastrarAluno
+            name: Cadastrar
+            meta:
+              id: req_cf49aaf72b644976a4ffa55cabf28ed6
+              created: 1764354657377
+              modified: 1764356989027
+              isPrivate: false
+              description: ""
+              sortKey: -1764354657377
+            method: POST
+            body:
+              mimeType: application/json
+              text: |
+                {
+                	"nome": "Isabelle",
+                	"turma": "2B"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/alunos
+            name: Listar
+            meta:
+              id: req_6dedd22b005f4d19a4101b5c7af4c0bd
+              created: 1764355000583
+              modified: 1764355025559
+              isPrivate: false
+              description: ""
+              sortKey: -1764355000583
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/deletar/5
+            name: Deletar
+            meta:
+              id: req_0ea7a8f13c5746f6bf06968072c17f27
+              created: 1764355040203
+              modified: 1764355084535
+              isPrivate: false
+              description: ""
+              sortKey: -1764355040203
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/aluno
+            name: Atualizar
+            meta:
+              id: req_f170dd0c639548a6a8235f96229437e2
+              created: 1764355094323
+              modified: 1764355139299
+              isPrivate: false
+              description: ""
+              sortKey: -1764355094323
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 6,
+                	"nome": "Isabelle Borges",
+                	"turma": "2B"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Inscrições
+        meta:
+          id: fld_1331e0433dbb4558bfd8e884d7d7820a
+          created: 1764355173401
+          modified: 1764355173401
+          sortKey: -1764355173401
+          description: ""
+        children:
+          - url: http://localhost:3000/cadastrarInscricoes
+            name: Cadastrar
+            meta:
+              id: req_ad6791bbba134621974aa3194c696ac8
+              created: 1764355176882
+              modified: 1764357020308
+              isPrivate: false
+              description: ""
+              sortKey: -1764355176882
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+
+                	"id_aluno": 1,
+                	"id_oficina": 2,
+                	"data_inscricao": "2025-12-01"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/inscricoes
+            name: Listar
+            meta:
+              id: req_938cd7c8ebad4acfad22f51db48e0e41
+              created: 1764355874364
+              modified: 1764355894259
+              isPrivate: false
+              description: ""
+              sortKey: -1764355874364
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/inscricao/8
+            name: deletar
+            meta:
+              id: req_d3d9f6b5f0934f84bcd19c5755b65a19
+              created: 1764355898935
+              modified: 1764355929845
+              isPrivate: false
+              description: ""
+              sortKey: -1764355898935
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/inscricao
+            name: Atualizar
+            meta:
+              id: req_9716c407ba4d4dc2bd7461fdc5cc52ba
+              created: 1764355948267
+              modified: 1764356011820
+              isPrivate: false
+              description: ""
+              sortKey: -1764355948267
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 9,
+                	"id_aluno": 1,
+                	"id_oficina": 2,
+                	"data_inscricao": "2025-12-20"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/relatorios/oficinas
+            name: " Total de inscrições por oficina"
+            meta:
+              id: req_acd9b0126a2f4b14a40323448cf5c033
+              created: 1764356050483
+              modified: 1764356127007
+              isPrivate: false
+              description: ""
+              sortKey: -1764356050483
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/relatorios/categorias
+            name: "Total de inscrições por categoria "
+            meta:
+              id: req_c314ca5f7def4e1da90e1979e14eb021
+              created: 1764356138993
+              modified: 1764356187888
+              isPrivate: false
+              description: ""
+              sortKey: -1764355999375
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Oficina
+        meta:
+          id: fld_3f3c68abfa8e4608889687759fe32492
+          created: 1764356217575
+          modified: 1764356217575
+          sortKey: -1764343191981.5
+          description: ""
+        children:
+          - url: http://localhost:3000/cadastrarOficinas
+            name: Cadastrar
+            meta:
+              id: req_5a6d1b956fa646b9bb1a43fcfd5e5a60
+              created: 1764356217577
+              modified: 1764357107223
+              isPrivate: false
+              description: ""
+              sortKey: -1764354657377
+            method: POST
+            body:
+              mimeType: application/json
+              text: |
+                {
+                	"nome": "ceramica",
+                	"categoria": "artes",
+                	"vagas": "10"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/oficinas
+            name: Listar
+            meta:
+              id: req_fd933e58b4f14ebcb2ab76885f4b6275
+              created: 1764356217579
+              modified: 1764356296795
+              isPrivate: false
+              description: ""
+              sortKey: -1764355000583
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/oficina/4
+            name: Deletar
+            meta:
+              id: req_632e7007a5bc44eb812b0e2a7460061e
+              created: 1764356217583
+              modified: 1764356804241
+              isPrivate: false
+              description: ""
+              sortKey: -1764355040203
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/oficina
+            name: Atualizar
+            meta:
+              id: req_d5a59f3c7f8044ab89db5bc8fb14e4c7
+              created: 1764356217588
+              modified: 1764356580219
+              isPrivate: false
+              description: ""
+              sortKey: -1764355094323
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 4,
+                	"name": "ceramica",
+                	"categoria": "artess",
+                	"vagas": "10"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.1.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+  - name: Alunos
+    meta:
+      id: fld_cc757bbd2b0640f49b1442ac24e207f7
+      created: 1764354547368
+      modified: 1764354555730
+      sortKey: -1763729315737.25
+      description: ""
+  - name: Alunos
+    meta:
+      id: fld_daa5277f704e4f8e901318512ee9963c
+      created: 1764354580456
+      modified: 1764354600984
+      sortKey: -1764029372187.375
+      description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466036788
+    modified: 1756466036788
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466036611
+    modified: 1756466036611
+    isPrivate: false
